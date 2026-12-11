@@ -285,7 +285,7 @@ of the semantic values from each match.
 
 Match 1 or more occurances of _peg_,
 eagerly consuming as many as possible.
-If succesful, the semantic value is a `list`
+If successful, the semantic value is a `list`
 of the semantic values from each match.
 Otherwise fail without consuming any input.
 
